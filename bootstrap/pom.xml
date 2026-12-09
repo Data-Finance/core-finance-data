@@ -33,6 +33,12 @@
   </dependencyManagement>
 
   <dependencies>
+    <!-- application e domain arrivano in modo transitivo -->
+    <dependency>
+      <groupId>com.datafinance</groupId>
+      <artifactId>infrastructure</artifactId>
+    </dependency>
+
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter-api</artifactId>

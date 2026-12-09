@@ -20,6 +20,22 @@
         <type>pom</type>
         <scope>import</scope>
       </dependency>
+      <!-- Moduli interni -->
+      <dependency>
+        <groupId>com.datafinance</groupId>
+        <artifactId>domain</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.datafinance</groupId>
+        <artifactId>application</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.datafinance</groupId>
+        <artifactId>infrastructure</artifactId>
+        <version>${project.version}</version>
+      </dependency>
     </dependencies>
   </dependencyManagement>
   <dependencies>
