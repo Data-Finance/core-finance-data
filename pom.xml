@@ -13,6 +13,8 @@
     <!-- surefire e failsafe vanno tenuti sulla stessa versione -->
     <surefire-plugin.version>3.3.0</surefire-plugin.version>
     <instancio.version>6.2.2</instancio.version>
+    <jspecify.version>1.0.1</jspecify.version>
+    <assertj.version>4.0.0-M1</assertj.version>
   </properties>
   <dependencyManagement>
     <dependencies>
@@ -44,6 +46,18 @@
         <groupId>com.datafinance</groupId>
         <artifactId>infrastructure</artifactId>
         <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jspecify</groupId>
+        <artifactId>jspecify</artifactId>
+        <scope>compile</scope>
+        <version>${jspecify.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.assertj</groupId>
+        <artifactId>assertj-core</artifactId>
+        <version>${assertj.version}</version>
+        <scope>test</scope>
       </dependency>
     </dependencies>
   </dependencyManagement>
@@ -120,6 +134,16 @@
         <plugin>
           <artifactId>maven-deploy-plugin</artifactId>
           <version>3.1.2</version>
+        </plugin>
+        <plugin>
+          <groupId>com.diffplug.spotless</groupId>
+          <artifactId>spotless-maven-plugin</artifactId>
+          <version>3.12.0</version>
+          <configuration>
+            <java>
+              <googleJavaFormat/>
+            </java>
+          </configuration>
         </plugin>
       </plugins>
     </pluginManagement>
