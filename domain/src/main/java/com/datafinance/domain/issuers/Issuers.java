@@ -1,4 +1,4 @@
-package issuers;
+package com.datafinance.domain.issuers;
 
 public enum Issuers {
   EURIZON,

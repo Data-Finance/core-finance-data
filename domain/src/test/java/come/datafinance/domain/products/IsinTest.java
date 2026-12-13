@@ -1,8 +1,9 @@
-package investment.products;
+package come.datafinance.domain.products;
 
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
+import com.datafinance.domain.products.Isin;
 import org.junit.jupiter.api.Test;
 
 class IsinTest {

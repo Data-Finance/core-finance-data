@@ -1,6 +1,6 @@
-package investment.products;
+package com.datafinance.domain.products;
 
-import issuers.Issuers;
+import com.datafinance.domain.issuers.Issuers;
 import java.net.URI;
 import java.util.Currency;
 

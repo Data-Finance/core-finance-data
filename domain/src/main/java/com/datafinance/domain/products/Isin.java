@@ -1,4 +1,4 @@
-package investment.products;
+package com.datafinance.domain.products;
 
 import java.util.Objects;
 
