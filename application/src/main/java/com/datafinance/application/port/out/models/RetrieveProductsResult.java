@@ -7,5 +7,7 @@ public sealed interface RetrieveProductsResult {
 
   record Successfully(List<Product> products) implements RetrieveProductsResult {}
 
-  record NotFounds() {}
+  record NotFound() implements RetrieveProductsResult {}
+
+  record Failure(String reason) implements RetrieveProductsResult {}
 }
