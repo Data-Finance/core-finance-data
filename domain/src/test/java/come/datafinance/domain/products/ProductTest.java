@@ -1,12 +1,15 @@
-package investment.products;
+package come.datafinance.domain.products;
 
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 import static org.assertj.core.api.BDDAssertions.assertThat;
 
-import issuers.Issuers;
+import com.datafinance.domain.issuers.Issuers;
 import java.net.URI;
 import java.util.Currency;
 import java.util.Locale;
+
+import com.datafinance.domain.products.Isin;
+import com.datafinance.domain.products.Product;
 import org.instancio.Instancio;
 import org.junit.jupiter.api.Test;
 
