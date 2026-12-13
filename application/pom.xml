@@ -20,6 +20,10 @@
       <groupId>com.datafinance</groupId>
       <artifactId>domain</artifactId>
     </dependency>
+    <dependency>
+      <groupId>org.jspecify</groupId>
+      <artifactId>jspecify</artifactId>
+    </dependency>
 
     <!-- Solo API standard Jakarta, nessuna implementazione Quarkus:
          CDI (@ApplicationScoped, @Inject) e @Transactional -->
