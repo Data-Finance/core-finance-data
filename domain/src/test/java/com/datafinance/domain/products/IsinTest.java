@@ -1,4 +1,4 @@
-package come.datafinance.domain.products;
+package com.datafinance.domain.products;
 
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;

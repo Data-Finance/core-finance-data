@@ -30,6 +30,11 @@
       <groupId>io.quarkus</groupId>
       <artifactId>quarkus-arc</artifactId>
     </dependency>
+    <!-- REST (Quarkus REST) + serializzazione JSON: ExceptionMapper e risposte di errore -->
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-rest-jackson</artifactId>
+    </dependency>
     <!-- implementazione JTA: senza, @Transactional in application non avrebbe effetto -->
     <dependency>
       <groupId>io.quarkus</groupId>
